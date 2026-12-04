@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Arthas",
+    "heroClass": "warrior",
+    "level": 1,
+    "experience": 0,
+    "gold": 50,
+    "achievements": []
+  },
+  {
+    "name": "Merlin",
+    "heroClass": "mage",
+    "level": 1,
+    "experience": 80,
+    "gold": 75,
+    "health": 85,
+    "weapon": {
+      "code": "staff",
+      "enchantments": []
+    },
+    "armor": {
+      "code": "robe",
+      "enchantments": []
+    },
+    "inventory": [
+      {
+        "code": "chainmail",
+        "enchantments": []
+      }
+    ],
+    "achievements": [
+      "first-blood"
+    ]
+  }
+]
