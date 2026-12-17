@@ -18,7 +18,7 @@ from .dto import ApiErrorResponse
 from .errors import register_handlers
 
 
-def create_app(save_file: Path | None = None) -> FastAPI:
+def create_app(save_file: Path | None = None, database_url: str | None = None) -> FastAPI:
     app = FastAPI(
         title="REST API — RPG Game",
         description="REST API для игровой системы из лабораторных работ",
@@ -37,7 +37,16 @@ def create_app(save_file: Path | None = None) -> FastAPI:
         save_directory.mkdir(parents=True, exist_ok=True)
         save_file = save_directory / "heroes.json"
 
-    game_facade = GameFacade(str(save_file))
+    repository = None
+    if database_url is not None:
+        from laba_07.database import open_database
+        from laba_07.repository import SqlAlchemyHeroRepository
+
+        engine = open_database(database_url)
+        app.state.database_engine = engine
+        repository = SqlAlchemyHeroRepository(engine)
+
+    game_facade = GameFacade(str(save_file), repository=repository)
     app.state.game = GameApiService(game_facade)
     app.state.game_lock = Lock()
 

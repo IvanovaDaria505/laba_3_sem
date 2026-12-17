@@ -28,8 +28,8 @@ ENCH_CODES = {
 
 
 class ApiMapper:
-    """Преобразует игровые объекты из GameFacade в DTO для API."""
 
+    
     def __init__(self, game: GameFacade):
         self.game = game
 

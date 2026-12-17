@@ -18,7 +18,7 @@ class ResponseDto(BaseModel):
 
 Code = Annotated[str, Field(pattern=r"\S")]
 
-# --- Запросы ---
+
 
 
 class CreateHeroRequest(RequestDto):
@@ -54,7 +54,7 @@ class ExpeditionRequest(RequestDto):
     tactic_code: Code = Field(description="Код тактики", examples=["cautious"])
 
 
-# --- Ответы ---
+
 
 
 class EnchantmentResponse(ResponseDto):
@@ -192,7 +192,7 @@ class ExpeditionResultResponse(ResponseDto):
     hero: HeroResponse
 
 
-# --- Ошибки ---
+# 0шибки
 
 ErrorCode = Literal[
     "VALIDATION_ERROR",

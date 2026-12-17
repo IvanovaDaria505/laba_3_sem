@@ -9,7 +9,7 @@ from chain import (
 from damage import Damage
 
 class TestDefense(unittest.TestCase):
-    """Поведенческий паттерн: Цепочка обязанностей."""
+    
 
     def test_armor_boundaries(self):
         for incoming, absorbed, remaining in (

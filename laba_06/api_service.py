@@ -19,10 +19,9 @@ from .dto import (
 
 
 class GameApiService:
-    """
-    Сервис между HTTP-контроллерами и игровым фасадом.
-    Игровые действия выполняются через GameFacade.
-    """
+    
+    
+    
 
     def __init__(self, game: GameFacade):
         self.game = game

@@ -8,23 +8,41 @@
     "achievements": []
   },
   {
+    "name": "Arthur",
+    "heroClass": "warrior",
+    "level": 1,
+    "experience": 0,
+    "gold": 50,
+    "health": 120,
+    "weapon": {
+      "code": "sword",
+      "enchantments": []
+    },
+    "armor": {
+      "code": "chainmail",
+      "enchantments": []
+    },
+    "inventory": [],
+    "achievements": []
+  },
+  {
     "name": "Merlin",
     "heroClass": "mage",
-    "level": 1,
-    "experience": 80,
-    "gold": 75,
-    "health": 85,
+    "level": 2,
+    "experience": 140,
+    "gold": 82,
+    "health": 100,
     "weapon": {
       "code": "staff",
       "enchantments": []
     },
     "armor": {
-      "code": "robe",
+      "code": "chainmail",
       "enchantments": []
     },
     "inventory": [
       {
-        "code": "chainmail",
+        "code": "robe",
         "enchantments": []
       }
     ],

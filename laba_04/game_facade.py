@@ -317,9 +317,9 @@ class ExtendedCatalog(ItemCatalog):
 
 
 class GameFacade:
-    def __init__(self, save_path: str | Path = "saves/heroes.json"):
+    def __init__(self, save_path: str | Path = "saves/heroes.json", repository=None):
         self._catalog = ExtendedCatalog()
-        self.repository = CachingHeroRepository(FileHeroRepository(Path(save_path)))
+        self.repository = repository or CachingHeroRepository(FileHeroRepository(Path(save_path)))
         self.events = GameEventPublisher()
         self.achievements = AchievementTracker()
         self.journal = ExpeditionJournal()
